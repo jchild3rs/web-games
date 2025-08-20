@@ -1,0 +1,16 @@
+{
+	"name": "@repo/ecs",
+	"version": "0.0.0",
+	"private": true,
+	"exports": {
+		".": "./src/main.ts"
+	},
+	"scripts": {
+		"check": "tsc --noEmit",
+		"build": "tsc"
+	},
+	"devDependencies": {
+		"vitest": "^3.2.4",
+		"typescript": "^5.9.2"
+	}
+}
